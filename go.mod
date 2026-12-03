@@ -1,6 +1,6 @@
 module github.com/sapcc/nova-password
 
-go 1.26.0
+go 1.27
 
 require (
 	github.com/google/uuid v1.6.0
